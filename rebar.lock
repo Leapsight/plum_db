@@ -3,6 +3,7 @@
   {git,"https://github.com/leapsight/app_config.git",
        {ref,"6c4aee8fc3d08b59e22183a530cb4ce29d4b348b"}},
   0},
+ {<<"backoff">>,{pkg,<<"backoff">>,<<"1.1.6">>},1},
  {<<"base62">>,
   {git,"https://github.com/leapsight/base62.git",
        {ref,"6e1c622c2e9bba51fadba44fa050d4b4ae706890"}},
@@ -31,7 +32,7 @@
   2},
  {<<"partisan">>,
   {git,"https://github.com/lasp-lang/partisan.git",
-       {ref,"baea305f6da57eb5b912135687b31bb7085f0b66"}},
+       {ref,"79bff1b3ade02149f26ae551104884e4fd8ced11"}},
   0},
  {<<"quickrand">>,{pkg,<<"quickrand">>,<<"2.0.7">>},2},
  {<<"recon">>,{pkg,<<"recon">>,<<"2.5.3">>},0},
@@ -50,6 +51,7 @@
  {<<"uuid">>,{pkg,<<"uuid_erl">>,<<"2.0.5">>},1}]}.
 [
 {pkg_hash,[
+ {<<"backoff">>, <<"83B72ED2108BA1EE8F7D1C22E0B4A00CFE3593A67DBC792799E8CCE9F42F796B">>},
  {<<"gproc">>, <<"AA9EC57F6C9FF065B16D96924168D7C7157CD1FD457680EFE4B1274F456FA500">>},
  {<<"observer_cli">>, <<"3C1BFB6D91BF68F6A3D15F46AE20DA0F7740D363EE5BC041191CE8722A6C4FAE">>},
  {<<"opentelemetry_api">>, <<"7B69ED4F40025C005DE0B74FCE8C0549625D59CB4DF12D15C32FE6DC5076FF42">>},
@@ -62,6 +64,7 @@
  {<<"types">>, <<"5782B67231E8C174FE2835395E71E669FE0121076779D2A09F1C0D58EE0E2F13">>},
  {<<"uuid">>, <<"60FAEEB7EDFD40847ED13CB0DD1044BAABE4E79A00C0CA9C4D13A073914B1016">>}]},
 {pkg_hash_ext,[
+ {<<"backoff">>, <<"CF0CFFF8995FB20562F822E5CC47D8CCF664C5ECDC26A684CBE85C225F9D7C39">>},
  {<<"gproc">>, <<"109F253C2787DE8A371A51179D4973230CBEC6239EE673FA12216A5CE7E4F902">>},
  {<<"observer_cli">>, <<"50DE6D95D814F447458BD5D72666A74624EDDB0EF98BDCEE61A0153AAE0865FF">>},
  {<<"opentelemetry_api">>, <<"6D7A27B7CAD2AD69A09CABF6670514CAFCEC717C8441BEB5C96322BAC3D05350">>},
